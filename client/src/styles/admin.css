@@ -1,0 +1,109 @@
+.admin-main {
+    max-width: 1240px;
+    padding-bottom: 60px;
+}
+
+.admin-hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 28px 32px;
+    border-radius: 16px;
+    background: linear-gradient(120deg, #0b0c0d 0%, #23282b 100%);
+    color: #f8f8ff;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.admin-hero h1 {
+    margin: 4px 0 6px;
+    font-size: clamp(26px, 3vw, 38px);
+}
+
+.admin-hero p {
+    margin: 0;
+    color: #d7d9df;
+}
+
+.admin-eyebrow {
+    letter-spacing: 0.22em;
+    font-size: 12px;
+    font-weight: 700;
+    color: #9aa0a6;
+}
+
+.admin-tabs .nav-link {
+    color: #212627;
+    font-weight: 600;
+    border-radius: 999px;
+    padding: 8px 20px;
+}
+
+.admin-tabs .nav-link.active {
+    background: #0b0c0d;
+    color: #ffffff;
+}
+
+.admin-tabs .badge {
+    margin-left: 6px;
+}
+
+.admin-card {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.admin-form-card {
+    border-top: 4px solid #0b0c0d;
+}
+
+.admin-product-thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    background: #f8f8ff;
+    border-radius: 8px;
+    border: 1px solid #e6e6ef;
+}
+
+.admin-preview {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    background: #ffffff;
+    border: 1px solid #e6e6ef;
+    border-radius: 8px;
+}
+
+.admin-muted {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.admin-table th {
+    white-space: nowrap;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #6b7280;
+}
+
+.admin-table td {
+    vertical-align: middle;
+}
+
+.admin-actions {
+    white-space: nowrap;
+}
+
+.admin-actions .btn + .btn {
+    margin-left: 6px;
+}
+
+@media (max-width: 576px) {
+    .admin-hero {
+        padding: 22px;
+    }
+}

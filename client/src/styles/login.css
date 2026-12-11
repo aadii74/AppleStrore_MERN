@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    width: 100%;
+    min-height: 100vh;
+}
+
+.login-banner{
+    width: 100%;
+    height: 666px;
+    background-size: cover;
+    background-position-y: bottom 46px;
+    background-repeat: no-repeat;
+    margin:0;
+  padding:134px 10px 10px 170px;
+}
+
+.login-container {
+  background: rgba(255,255,255,0.5);
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      width: 350px;
+      height: 345px;
+     padding:27px 44px;}
+  
+  .login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .login-container input[type="text"],[type="email"],[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+    margin: 16px 0px;
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+  
+  .login-container input:focus {
+    border-color: #007bff;
+  }
+  
+  .sbtn{
+    width: 100%;
+    padding: 12px;
+    background: gray ;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-top: 16px;
+  }
+  
+   .sbtn:hover {
+    background: #0056b3;
+  }
+
+  .login-container p {
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .login-container a {
+    color: #0056b3;
+    text-decoration: none;
+  }
+  
+  .login-container a:hover {
+    text-decoration: underline;
+  }
+
+  .fa-arrow-left::before {
+    content: "\f060";
+    position: relative;
+    right: 140px;
+    top: -115px;
+    font-size: 26px;
+  }
+
+  @media (max-width: 768px) {
+    .login-banner {
+      height: auto;
+      min-height: 100vh;
+      padding: 80px 16px 40px;
+      background-position: center;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      margin: 0 auto;
+      padding: 28px 24px;
+    }
+  }
+
+  
